@@ -2,7 +2,7 @@
     "servers": [
         {
             "name": "§bComplex",
-            "ip": "cobblemon.mc-complex.com",
+            "ip": "cobble.mc-complex.com",
             "order": 0
         }
     ]
